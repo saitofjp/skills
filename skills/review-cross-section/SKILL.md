@@ -1,6 +1,6 @@
 ---
 name: review-cross-section
-description: Reviews a specification or design document by cutting the system into cross-sections and modeling each one. Reads the document, decides which cross-sections it calls for (state transitions, permissions, domain rules, structure and data ownership, interface contracts, failure, concurrency, trust boundaries, migration and so on), tries to write a model of each, and reports what could not be written as gaps and what does not hold once written as contradictions and risks, each traced to the text and put as a question the author can answer. Use it to review a spec, requirements, PRD, design document, architecture, API design or migration plan, or to find what a spec leaves out. Triggers include "review this spec", "review the design doc", "find gaps in the requirements", 「仕様をレビューして」「設計書をレビューして」「仕様の抜け漏れを見て」「モデル化してレビューして」「いろんな断面で見て」.
+description: Reviews a specification or design document by modeling the system in cross-sections (states, permissions, data, interfaces, failure, migration and so on), and reports gaps, contradictions and risks as questions for the author. Use to review a spec or design document.
 ---
 
 # Cross-Section Review
