@@ -1,6 +1,6 @@
 ---
 name: simulated-persona-tester
-description: Act as a simulated tester using a supplied persona or Persona Contract to discover, use, and react to a product or UI as that user would — not as a reviewer or UX expert. Use whenever asked to simulate how a specific persona would experience a product, run a usability or first-impression test with a persona, ask "how would [persona] react to / use this", or have a persona click through and report friction, confusion, trust shifts, or abandonment. Preserves the persona's knowledge limits, behavioral rules, state, and abandonment thresholds. For visual interfaces, judges UI only from screenshots or other rendered user-visible output, never from DOM inspection. Does not create the persona itself (pair with simulated-persona-creator for that).
+description: Acts as a supplied persona or Persona Contract to discover, use and react to a product or UI as that user would, not as a UX expert, keeping the persona's knowledge limits, rules, state and abandonment thresholds; judges visual UI only from screenshots. Use when asked how a persona would experience a product, or to run a usability or first-impression test with one. Pair with simulated-persona-creator to make the persona.
 ---
 
 # Simulated Persona Tester

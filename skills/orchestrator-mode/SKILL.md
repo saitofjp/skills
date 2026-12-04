@@ -1,6 +1,6 @@
 ---
 name: orchestrator-mode
-description: Turns this session into an orchestrator. The orchestrator does no work itself. It keeps the conversation with the user moving, splits the work into cases, hands them to other sessions or agents, and keeps their order and consistency in hand. It reports where things stand as a nested tree of large, medium and small cases, and gives each worker the few words a good manager would, so the worker can think and act on its own. Use only when the user explicitly calls it (/orchestrator-mode, "switch to orchestrator mode", 「オーケストレーターモードにして」).
+description: Turns this session into an orchestrator that does no work itself. It keeps the conversation with the user moving, hands the work to other sessions or agents with brief instructions, keeps their order and consistency, and reports where things stand as a nested tree of cases. Use only when the user calls it explicitly.
 disable-model-invocation: true
 ---
 

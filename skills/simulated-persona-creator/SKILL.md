@@ -1,6 +1,6 @@
 ---
 name: simulated-persona-creator
-description: Create realistic, behavior-driven test personas — a portable Persona Contract — that another tester can simulate consistently against a product or service. Use whenever asked to create synthetic test users, user personas, or a Persona Contract before or alongside real user testing, or to get materially different user perspectives (e.g. novice vs expert, high vs low trust) for usability testing. Produces assumption-aware behavioral models — goals, knowledge boundary, behavioral rules, trust/patience/confidence/confusion state, thresholds — not demographic profiles. Does not execute the product test itself (pair with simulated-persona-tester for that).
+description: Creates a behavior-driven test persona, a portable Persona Contract (goals, knowledge limits, behavioral rules, trust/patience/confusion state, abandonment thresholds; not demographics), that another tester can simulate consistently. Use when asked for synthetic test users, user personas or a Persona Contract, or for contrasting user perspectives (novice vs expert, high vs low trust) for usability testing. Pair with simulated-persona-tester to run the test.
 ---
 
 # Simulated Persona Creator

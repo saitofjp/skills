@@ -1,6 +1,6 @@
 ---
 name: review-birds-eye
-description: Reviews a change from a bird's-eye view, the way a senior engineer does. Reads from the code up to its design and judges whether the change is sound in design (carried through consistently in the related code) and in non-functional requirements (side effects such as slowdowns or unintended data changes, security as design). Use it for a design, architecture or big-picture review of a PR, branch, diff or design document, or to check a change for side effects. Triggers include "bird's-eye review", "review the design", 「俯瞰してレビューして」「設計レビューして」「シニア目線でレビューして」「副作用がないか見て」.
+description: Reviews a change (PR, branch, diff or design document) from a bird's-eye view, as a senior engineer would, for the soundness of its design and its side effects on non-functional requirements. Use for a bird's-eye, design or architecture review.
 ---
 
 # Bird's-Eye Review

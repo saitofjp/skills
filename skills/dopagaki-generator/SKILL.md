@@ -1,6 +1,6 @@
 ---
 name: dopagaki-generator
-description: Turns the given content (script, bullet points, file, or URL) into an auto-playing interactive web presentation (a single 16:9 HTML file) packed with the over-the-top "dopagaki" style popular on Japanese social media (Japanese video games × pachinko × Japanese anime opening sequences × short video × MAD/AMV). Screen-record the auto-play in a browser and it becomes a social media video. Use for requests like "make it dopagaki", "turn this into a dopagaki-style presentation", "make an insanely flashy motion presentation", "make a hype video for social media", or in Japanese 「ドパガキにして」「ドパガキ風のプレゼンにして」「超派手なモーションプレゼンを作って」「SNS用の煽り演出動画にして」.
+description: Turns given content (script, bullet points, file or URL) into an over-the-top, auto-playing motion presentation in a single 16:9 HTML file, in the "dopagaki" (ドパガキ) style of Japanese social media (video games × pachinko × anime openings × short video × MAD/AMV). Screen-record it to get a social media video. Use when asked to make something dopagaki-style, or for a wildly flashy hype presentation or video.
 ---
 
 # Dopagaki Generator
